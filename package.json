@@ -1,0 +1,6 @@
+{
+  "name": "pocketbook-spider-art",
+  "private": true,
+  "scripts": { "art": "node faces.cjs && node icon.cjs" },
+  "devDependencies": { "sharp": "0.34.5" }
+}

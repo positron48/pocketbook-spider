@@ -1,0 +1,10 @@
+/build/
+/dist/
+/.venv/
+/node_modules/
+__pycache__/
+*.sav
+*.app
+*.zip
+.DS_Store
+._*
